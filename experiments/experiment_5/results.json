@@ -1,0 +1,52 @@
+{
+  "parameters": {
+    "n_estimators": 300,
+    "max_depth": 7,
+    "learning_rate": 0.03
+  },
+  "results": {
+    "accuracy": 0.9783333333333334,
+    "roc_auc": 0.9962138888888887,
+    "precision": 0.9948275862068966,
+    "recall": 0.9616666666666667,
+    "f1_score": 0.9779661016949153
+  },
+  "classification_report": {
+    "0": {
+      "precision": 0.9629032258064516,
+      "recall": 0.995,
+      "f1-score": 0.978688524590164,
+      "support": 600.0
+    },
+    "1": {
+      "precision": 0.9948275862068966,
+      "recall": 0.9616666666666667,
+      "f1-score": 0.9779661016949153,
+      "support": 600.0
+    },
+    "accuracy": 0.9783333333333334,
+    "macro avg": {
+      "precision": 0.9788654060066742,
+      "recall": 0.9783333333333333,
+      "f1-score": 0.9783273131425396,
+      "support": 1200.0
+    },
+    "weighted avg": {
+      "precision": 0.978865406006674,
+      "recall": 0.9783333333333334,
+      "f1-score": 0.9783273131425396,
+      "support": 1200.0
+    }
+  },
+  "notes": "Extreme severity attacks violating all physics limits. Optimized hyperparameters.",
+  "unique_classes": {
+    "train": [
+      0,
+      1
+    ],
+    "val": [
+      0,
+      1
+    ]
+  }
+}

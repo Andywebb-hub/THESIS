@@ -1,0 +1,52 @@
+{
+  "parameters": {
+    "n_estimators": 150,
+    "max_depth": 5,
+    "learning_rate": 0.08
+  },
+  "results": {
+    "accuracy": 0.9433333333333334,
+    "roc_auc": 0.9937277777777778,
+    "precision": 0.9581497797356828,
+    "recall": 0.9666666666666667,
+    "f1_score": 0.9623893805309734
+  },
+  "classification_report": {
+    "0": {
+      "precision": 0.8972602739726028,
+      "recall": 0.8733333333333333,
+      "f1-score": 0.8851351351351351,
+      "support": 300.0
+    },
+    "1": {
+      "precision": 0.9581497797356828,
+      "recall": 0.9666666666666667,
+      "f1-score": 0.9623893805309734,
+      "support": 900.0
+    },
+    "accuracy": 0.9433333333333334,
+    "macro avg": {
+      "precision": 0.9277050268541428,
+      "recall": 0.9199999999999999,
+      "f1-score": 0.9237622578330542,
+      "support": 1200.0
+    },
+    "weighted avg": {
+      "precision": 0.9429274032949129,
+      "recall": 0.9433333333333334,
+      "f1-score": 0.943075819182014,
+      "support": 1200.0
+    }
+  },
+  "notes": "Added low severity spoofing attacks (random jump, gradual drift, ghost flight).",
+  "unique_classes": {
+    "train": [
+      0,
+      1
+    ],
+    "val": [
+      0,
+      1
+    ]
+  }
+}

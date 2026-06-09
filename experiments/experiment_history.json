@@ -1,0 +1,92 @@
+[
+  {
+    "id": 1,
+    "name": "Experiment 1: Baseline with Basic Attacks",
+    "timestamp": "2026-04-06T23:09:16.665578",
+    "parameters": {
+      "n_estimators": 100,
+      "max_depth": 4,
+      "learning_rate": 0.1
+    },
+    "results": {
+      "accuracy": 0.885,
+      "roc_auc": 0.97995,
+      "precision": 0.885,
+      "recall": 0.885,
+      "f1_score": 0.885
+    },
+    "notes": "Baseline with legitimate flights and basic random jump attacks."
+  },
+  {
+    "id": 2,
+    "name": "Experiment 2: Low Severity Multiple Attacks",
+    "timestamp": "2026-04-06T23:09:58.059316",
+    "parameters": {
+      "n_estimators": 150,
+      "max_depth": 5,
+      "learning_rate": 0.08
+    },
+    "results": {
+      "accuracy": 0.9433333333333334,
+      "roc_auc": 0.9937277777777778,
+      "precision": 0.9581497797356828,
+      "recall": 0.9666666666666667,
+      "f1_score": 0.9623893805309734
+    },
+    "notes": "Added low severity spoofing attacks (random jump, gradual drift, ghost flight)."
+  },
+  {
+    "id": 3,
+    "name": "Experiment 3: Medium Severity + More Attack Types",
+    "timestamp": "2026-04-06T23:10:27.752370",
+    "parameters": {
+      "n_estimators": 200,
+      "max_depth": 5,
+      "learning_rate": 0.05
+    },
+    "results": {
+      "accuracy": 0.9641666666666666,
+      "roc_auc": 0.996160625,
+      "precision": 0.9799398194583752,
+      "recall": 0.977,
+      "f1_score": 0.9784677015523285
+    },
+    "notes": "Increased attack severity to medium. Added sudden turn and vertical anomaly attacks."
+  },
+  {
+    "id": 4,
+    "name": "Experiment 4: High Severity + Balanced Dataset",
+    "timestamp": "2026-04-06T23:10:56.111460",
+    "parameters": {
+      "n_estimators": 250,
+      "max_depth": 6,
+      "learning_rate": 0.05
+    },
+    "results": {
+      "accuracy": 0.982,
+      "roc_auc": 0.9946659999999999,
+      "precision": 0.9979338842975206,
+      "recall": 0.966,
+      "f1_score": 0.9817073170731707
+    },
+    "notes": "High severity attacks. Dataset balanced between legitimate and spoofed samples."
+  },
+  {
+    "id": 5,
+    "name": "Experiment 5: Extreme Severity + Optimized Hyperparameters",
+    "timestamp": "2026-04-06T23:11:23.882412",
+    "parameters": {
+      "n_estimators": 300,
+      "max_depth": 7,
+      "learning_rate": 0.03
+    },
+    "results": {
+      "accuracy": 0.9783333333333334,
+      "roc_auc": 0.9962138888888887,
+      "precision": 0.9948275862068966,
+      "recall": 0.9616666666666667,
+      "f1_score": 0.9779661016949153
+    },
+    "notes": "Extreme severity attacks violating all physics limits. Optimized hyperparameters."
+  }
+]

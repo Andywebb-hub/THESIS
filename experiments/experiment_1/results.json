@@ -1,0 +1,52 @@
+{
+  "parameters": {
+    "n_estimators": 100,
+    "max_depth": 4,
+    "learning_rate": 0.1
+  },
+  "results": {
+    "accuracy": 0.885,
+    "roc_auc": 0.97995,
+    "precision": 0.885,
+    "recall": 0.885,
+    "f1_score": 0.885
+  },
+  "classification_report": {
+    "0": {
+      "precision": 0.885,
+      "recall": 0.885,
+      "f1-score": 0.885,
+      "support": 200.0
+    },
+    "1": {
+      "precision": 0.885,
+      "recall": 0.885,
+      "f1-score": 0.885,
+      "support": 200.0
+    },
+    "accuracy": 0.885,
+    "macro avg": {
+      "precision": 0.885,
+      "recall": 0.885,
+      "f1-score": 0.885,
+      "support": 400.0
+    },
+    "weighted avg": {
+      "precision": 0.885,
+      "recall": 0.885,
+      "f1-score": 0.885,
+      "support": 400.0
+    }
+  },
+  "notes": "Baseline with legitimate flights and basic random jump attacks.",
+  "unique_classes": {
+    "train": [
+      0,
+      1
+    ],
+    "val": [
+      0,
+      1
+    ]
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "parameters": {
+    "n_estimators": 250,
+    "max_depth": 6,
+    "learning_rate": 0.05
+  },
+  "results": {
+    "accuracy": 0.982,
+    "roc_auc": 0.9946659999999999,
+    "precision": 0.9979338842975206,
+    "recall": 0.966,
+    "f1_score": 0.9817073170731707
+  },
+  "classification_report": {
+    "0": {
+      "precision": 0.9670542635658915,
+      "recall": 0.998,
+      "f1-score": 0.9822834645669292,
+      "support": 500.0
+    },
+    "1": {
+      "precision": 0.9979338842975206,
+      "recall": 0.966,
+      "f1-score": 0.9817073170731707,
+      "support": 500.0
+    },
+    "accuracy": 0.982,
+    "macro avg": {
+      "precision": 0.9824940739317061,
+      "recall": 0.982,
+      "f1-score": 0.9819953908200499,
+      "support": 1000.0
+    },
+    "weighted avg": {
+      "precision": 0.9824940739317061,
+      "recall": 0.982,
+      "f1-score": 0.98199539082005,
+      "support": 1000.0
+    }
+  },
+  "notes": "High severity attacks. Dataset balanced between legitimate and spoofed samples.",
+  "unique_classes": {
+    "train": [
+      0,
+      1
+    ],
+    "val": [
+      0,
+      1
+    ]
+  }
+}

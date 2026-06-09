@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dashboard</title>
+    <script>
+        async function fetchAlerts() {
+            const response = await fetch('/api/alerts');
+            const data = await response.json();
+            const alertsDiv = document.getElementById('alerts');
+            alertsDiv.innerHTML = '<h3>Recent Alerts</h3><ul>' +
+                data.alerts.map(alert => `<li>${alert.time}: Spoofing detected for ${alert.icao}</li>`).join('') +
+                '</ul>';
+        }
+        setInterval(fetchAlerts, 5000);
+        window.onload = fetchAlerts;
+    </script>
+</head>
+<body>
+    <h2>ADS-B Spoofing Detector Dashboard</h2>
+    <a href="/logout">Logout</a>
+    <div id="alerts"></div>
+</body>
+</html>
